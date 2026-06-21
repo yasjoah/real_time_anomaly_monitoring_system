@@ -184,6 +184,3 @@ Ingest a single sensor reading.
 - WebSocket push for dashboard updates instead of polling
 - Per-signal thresholds and multi-sensor fusion
 
-## License
-
-Add your license here.
